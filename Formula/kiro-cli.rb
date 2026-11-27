@@ -1,9 +1,9 @@
 class KiroCli < Formula
   desc "Kiro CLI — agentic AI development from the terminal"
   homepage "https://kiro.dev/cli/"
-  version "3.5.0"
+  version "3.6.2"
   url "https://desktop-release.q.us-east-1.amazonaws.com/#{version}/kirocli-x86_64-linux.tar.gz"
-  sha256 "98f016b746b342d8337a0e937cabecc381037e2e920ea0ffaae649e51ef59d4e"
+  sha256 "ffa5b53423a399249bbdbd69dc00686f60bbcf4637f59895796b81d401a1435f"
 
   def install
     # kiro-cli 3.0.0 consolidated the chat/term binaries into a single
