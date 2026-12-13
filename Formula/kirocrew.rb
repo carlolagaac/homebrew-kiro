@@ -1,9 +1,9 @@
 class Kirocrew < Formula
   desc "Persistent AI workspace that self-improves and continues beyond one session"
   homepage "https://github.com/kirodotdev/KiroCrew"
-  version "0.14.2"
+  version "0.15.0"
   url "https://github.com/kirodotdev/KiroCrew/releases/download/v#{version}/KiroCrew-#{version}-x86_64.AppImage"
-  sha256 "8dbd0463814990db7c9ac963e4e4d425dd0b8e9e283218933d2801c12ccafd95"
+  sha256 "bde17a1fe2393957dce577d801ee3111b56f4320b72a3dc249db7550d960734e"
   license "Apache-2.0"
 
   depends_on :linux
